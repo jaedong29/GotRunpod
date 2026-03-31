@@ -1,0 +1,12 @@
+# Non-torch dependencies only.
+# Install torch/torchvision/torchaudio from CUDA wheel index in 00_setup_runpod.sh.
+numpy==1.26.4
+scipy==1.12.0
+matplotlib==3.8.3
+pandas==2.2.1
+PyYAML==6.0.1
+soundfile==0.12.1
+librosa==0.10.2.post1
+tqdm==4.66.2
+tensorboard==2.16.2
+mir_eval==0.7
